@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore histórias, habilidades e atributos de personagens inesquecíveis dos games.">
+  <title>Game Vault — Lendas dos games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#personagens">Ir para os personagens</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Game Vault, início">
+        <span class="brand-mark" aria-hidden="true"><span>G</span></span>
+        <span class="brand-name">GAME<span>VAULT</span><small>CHARACTER ARCHIVE</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a class="nav-active" href="#personagens">Personagens</a>
+        <a href="#sobre">Sobre o projeto</a>
+      </nav>
+      <a class="header-cta" href="#personagens">Explorar coleção <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- A abertura apresenta a coleção antes de levar o visitante à galeria. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker"><span></span> UMA COLEÇÃO PARA QUEM JOGA</p>
+          <h1 id="hero-title">LENDAS NÃO<br><em>NASCEM PRONTAS.</em></h1>
+          <p class="hero-description">Heróis, sobreviventes e foras da lei. Conheça os personagens que transformaram jogos em histórias inesquecíveis.</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#personagens">Explorar personagens <span aria-hidden="true">↗</span></a>
+            <span class="hero-count"><strong>08</strong><span>personagens<br>para descobrir</span></span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-poster poster-left"></div>
+          <div class="hero-poster poster-center"></div>
+          <div class="hero-poster poster-right"></div>
+          <div class="hero-art-caption"><span>O UNIVERSO É SEU</span><strong>ESCOLHA SUA LENDA</strong></div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="collection container" id="personagens" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><p class="section-kicker"><span></span> O ARQUIVO</p><h2 id="collection-title">ESCOLHA SEU <em>PERSONAGEM.</em></h2><p>Oito universos. Imagens temáticas ilustrativas.</p></div>
+        <div class="interaction-hint"><span aria-hidden="true">⟳</span><p>Passe o mouse, toque ou use espaço<br><strong>para descobrir mais</strong></p></div>
+      </div>
+
+      <!-- Cada checkbox é um controle nativo: clique, toque ou use espaço para virar o card. -->
+      <div class="card-grid">
+        <article class="card card-geralt">
+          <input class="card-toggle" type="checkbox" id="card-geralt" aria-label="Virar cartão de Geralt de Rívia">
+          <div class="card-inner">
+            <div class="card-face card-front">
+              <img src="img/geralt-tema.jpg" alt="Ilustração temática de um guerreiro em uma floresta" loading="lazy">
+              <span class="card-number">01 <span>/ 08</span></span><span class="card-category">CAÇADOR DE MONSTROS</span>
+              <div class="card-front-copy"><p>THE WITCHER 3: WILD HUNT</p><h3>GERALT DE RÍVIA</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div>
+              <label class="card-front-action" for="card-geralt"><span class="sr-only">Virar cartão de Geralt de Rívia</span></label>
+            </div>
+            <div class="card-face card-back"><div class="back-top"><span>THE WITCHER 3</span><span>01 / 08</span></div><p class="back-class">CAÇADOR DE MONSTROS</p><h3>GERALT DE RÍVIA</h3><p class="back-story">Um bruxo mutante em busca de seu lugar em um mundo onde monstros nem sempre são as criaturas mais perigosas.</p><p class="abilities"><strong>Habilidades</strong> Espadas, sinais mágicos e alquimia.</p><div class="stats" aria-label="Atributos de Geralt"><div><span>Força</span><b>85</b><i class="level-85"></i></div><div><span>Velocidade</span><b>80</b><i class="level-80"></i></div><div><span>Resistência</span><b>90</b><i class="level-90"></i></div></div><label class="back-action" for="card-geralt">↶ &nbsp; Voltar ao card</label></div>
+          </div>
+        </article>
+
+        <article class="card card-kratos">
+          <input class="card-toggle" type="checkbox" id="card-kratos" aria-label="Virar cartão de Kratos">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/kratos-tema.jpg" alt="Ilustração temática de um guerreiro espartano" loading="lazy"><span class="card-number">02 <span>/ 08</span></span><span class="card-category">DEUS DA GUERRA</span><div class="card-front-copy"><p>GOD OF WAR</p><h3>KRATOS</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-kratos"><span class="sr-only">Virar cartão de Kratos</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>GOD OF WAR</span><span>02 / 08</span></div><p class="back-class">DEUS DA GUERRA</p><h3>KRATOS</h3><p class="back-story">Longe de seu passado espartano, o guerreiro enfrenta deuses e monstros enquanto ensina seu filho a sobreviver.</p><p class="abilities"><strong>Habilidades</strong> Machado Leviatã, combate e força divina.</p><div class="stats" aria-label="Atributos de Kratos"><div><span>Força</span><b>100</b><i class="level-100"></i></div><div><span>Velocidade</span><b>70</b><i class="level-70"></i></div><div><span>Resistência</span><b>98</b><i class="level-98"></i></div></div><label class="back-action" for="card-kratos">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-aloy">
+          <input class="card-toggle" type="checkbox" id="card-aloy" aria-label="Virar cartão de Aloy">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/aloy-tema.jpg" alt="Imagem temática de uma guerreira com espada na neve" loading="lazy"><span class="card-number">03 <span>/ 08</span></span><span class="card-category">CAÇADORA</span><div class="card-front-copy"><p>HORIZON ZERO DAWN</p><h3>ALOY</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-aloy"><span class="sr-only">Virar cartão de Aloy</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>HORIZON ZERO DAWN</span><span>03 / 08</span></div><p class="back-class">CAÇADORA</p><h3>ALOY</h3><p class="back-story">Uma caçadora determinada a desvendar suas origens e os segredos de um mundo dominado por máquinas.</p><p class="abilities"><strong>Habilidades</strong> Arco, furtividade e análise de máquinas.</p><div class="stats" aria-label="Atributos de Aloy"><div><span>Força</span><b>72</b><i class="level-72"></i></div><div><span>Velocidade</span><b>90</b><i class="level-90"></i></div><div><span>Resistência</span><b>85</b><i class="level-85"></i></div></div><label class="back-action" for="card-aloy">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-jin">
+          <input class="card-toggle" type="checkbox" id="card-jin" aria-label="Virar cartão de Jin Sakai">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/jin-tema.jpg" alt="Imagem temática de um samurai diante de um templo" loading="lazy"><span class="card-number">04 <span>/ 08</span></span><span class="card-category">SAMURAI</span><div class="card-front-copy"><p>GHOST OF TSUSHIMA</p><h3>JIN SAKAI</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-jin"><span class="sr-only">Virar cartão de Jin Sakai</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>GHOST OF TSUSHIMA</span><span>04 / 08</span></div><p class="back-class">SAMURAI</p><h3>JIN SAKAI</h3><p class="back-story">Para proteger sua ilha de uma invasão, um samurai precisa encontrar um novo caminho e se tornar o Fantasma.</p><p class="abilities"><strong>Habilidades</strong> Katana, arco e táticas furtivas.</p><div class="stats" aria-label="Atributos de Jin"><div><span>Força</span><b>82</b><i class="level-82"></i></div><div><span>Velocidade</span><b>92</b><i class="level-92"></i></div><div><span>Resistência</span><b>84</b><i class="level-84"></i></div></div><label class="back-action" for="card-jin">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-lara">
+          <input class="card-toggle" type="checkbox" id="card-lara" aria-label="Virar cartão de Lara Croft">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/lara-tema.png" alt="Ilustração temática de uma aventureira" loading="lazy"><span class="card-number">05 <span>/ 08</span></span><span class="card-category">EXPLORADORA</span><div class="card-front-copy"><p>RISE OF THE TOMB RAIDER</p><h3>LARA CROFT</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-lara"><span class="sr-only">Virar cartão de Lara Croft</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>TOMB RAIDER</span><span>05 / 08</span></div><p class="back-class">EXPLORADORA</p><h3>LARA CROFT</h3><p class="back-story">Arqueóloga e aventureira, Lara atravessa territórios hostis para descobrir os mistérios das civilizações antigas.</p><p class="abilities"><strong>Habilidades</strong> Escalada, arco e sobrevivência.</p><div class="stats" aria-label="Atributos de Lara"><div><span>Força</span><b>75</b><i class="level-75"></i></div><div><span>Velocidade</span><b>88</b><i class="level-88"></i></div><div><span>Resistência</span><b>91</b><i class="level-91"></i></div></div><label class="back-action" for="card-lara">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-leon">
+          <input class="card-toggle" type="checkbox" id="card-leon" aria-label="Virar cartão de Leon S. Kennedy">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/leon-tema.jpg" alt="Imagem temática de um soldado em uma floresta" loading="lazy"><span class="card-number">06 <span>/ 08</span></span><span class="card-category">AGENTE ESPECIAL</span><div class="card-front-copy"><p>RESIDENT EVIL 4</p><h3>LEON S. KENNEDY</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-leon"><span class="sr-only">Virar cartão de Leon S. Kennedy</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>RESIDENT EVIL 4</span><span>06 / 08</span></div><p class="back-class">AGENTE ESPECIAL</p><h3>LEON S. KENNEDY</h3><p class="back-story">Sobrevivente de Raccoon City, Leon retorna à ação em uma missão de resgate cercada por horrores.</p><p class="abilities"><strong>Habilidades</strong> Pontaria, combate corpo a corpo e estratégia.</p><div class="stats" aria-label="Atributos de Leon"><div><span>Força</span><b>80</b><i class="level-80"></i></div><div><span>Velocidade</span><b>82</b><i class="level-82"></i></div><div><span>Resistência</span><b>88</b><i class="level-88"></i></div></div><label class="back-action" for="card-leon">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-arthur">
+          <input class="card-toggle" type="checkbox" id="card-arthur" aria-label="Virar cartão de Arthur Morgan">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/arthur-tema.jpg" alt="Ilustração temática de um vaqueiro a cavalo" loading="lazy"><span class="card-number">07 <span>/ 08</span></span><span class="card-category">FORA DA LEI</span><div class="card-front-copy"><p>RED DEAD REDEMPTION 2</p><h3>ARTHUR MORGAN</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-arthur"><span class="sr-only">Virar cartão de Arthur Morgan</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>RED DEAD REDEMPTION 2</span><span>07 / 08</span></div><p class="back-class">FORA DA LEI</p><h3>ARTHUR MORGAN</h3><p class="back-story">Em um Velho Oeste que desaparece, Arthur questiona sua lealdade e o legado que deixará para trás.</p><p class="abilities"><strong>Habilidades</strong> Tiro certeiro, rastreamento e sobrevivência.</p><div class="stats" aria-label="Atributos de Arthur"><div><span>Força</span><b>84</b><i class="level-84"></i></div><div><span>Velocidade</span><b>72</b><i class="level-72"></i></div><div><span>Resistência</span><b>92</b><i class="level-92"></i></div></div><label class="back-action" for="card-arthur">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+
+        <article class="card card-spiderman">
+          <input class="card-toggle" type="checkbox" id="card-spiderman" aria-label="Virar cartão de Homem-Aranha">
+          <div class="card-inner"><div class="card-face card-front"><img src="img/aranha-tema.jpg" alt="Imagem temática do Homem-Aranha" loading="lazy"><span class="card-number">08 <span>/ 08</span></span><span class="card-category">SUPER-HERÓI</span><div class="card-front-copy"><p>MARVEL'S SPIDER-MAN</p><h3>HOMEM-ARANHA</h3><span class="card-discover">Descobrir personagem <b aria-hidden="true">↗</b></span></div><label class="card-front-action" for="card-spiderman"><span class="sr-only">Virar cartão de Homem-Aranha</span></label></div>
+            <div class="card-face card-back"><div class="back-top"><span>MARVEL'S SPIDER-MAN</span><span>08 / 08</span></div><p class="back-class">SUPER-HERÓI</p><h3>HOMEM-ARANHA</h3><p class="back-story">Peter Parker equilibra a vida pessoal com a responsabilidade de proteger Nova York de grandes ameaças.</p><p class="abilities"><strong>Habilidades</strong> Teias, sentido-aranha e acrobacias.</p><div class="stats" aria-label="Atributos do Homem-Aranha"><div><span>Força</span><b>90</b><i class="level-90"></i></div><div><span>Velocidade</span><b>98</b><i class="level-98"></i></div><div><span>Resistência</span><b>86</b><i class="level-86"></i></div></div><label class="back-action" for="card-spiderman">↶ &nbsp; Voltar ao card</label></div></div>
+        </article>
+      </div>
+      <p class="collection-note"><span></span> UMA HOMENAGEM A PERSONAGENS QUE MARCARAM GERAÇÕES <span></span></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="sobre"><div class="container footer-inner"><div><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><span>G</span></span><span class="brand-name">GAME<span>VAULT</span><small>CHARACTER ARCHIVE</small></span></a><p>Grandes personagens. Histórias que ficam.</p></div><div class="footer-note"><p>Feito por fãs, para fãs de games.</p><small>Personagens e imagens pertencem aos seus respectivos criadores.</small></div><a class="back-to-top" href="#inicio">Voltar ao topo ↑</a></div></footer>
+</body>
+</html>
